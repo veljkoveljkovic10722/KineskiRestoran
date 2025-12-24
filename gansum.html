@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title class="english">Northernaaa - Glavna jela</title>
+    <title class="serbian">Northern - Glavna jela</title>
+    
+    <link rel="icon" href="img/logo.png" type="image/x-icon"></title>
+
+    <!-- Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <div id="meni1">
+         <!-- HEADER -->
+    <div id="meni1">
+        <div class="content-container nav-cont serbian">
+            <header class="header">
+                <nav class="navbar navbar-expand-lg navbar-light navigacija">
+                    <div class="logo">
+                        <a class="navbar-brand" href="index.html">
+                            <img src="img/logo.png" width="30" height="30" class="header-logo" alt="Logo">
+                        </a>
+                    </div>
+                    <div class="meni">
+                        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav ml-auto">
+                            <li class="nav-item active">
+                                <a class="nav-link" href="index.html">Pocetna<span class="sr-only">(current)</span></a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="galerija.html">Galerija</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="jelovnik.html" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                    Jelovnik
+                                </a>
+                                <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                    <a class="dropdown-item" href="jelovnik.html">Kompletna ponuda</a>
+                                    <a class="dropdown-item" href="predjela.html">Predjelo</a>
+                                    <a class="dropdown-item" href="glavna.html">Glavno jelo</a>
+                                    <a class="dropdown-item" href="dezert.html">Dezert</a>
+                                </div>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="mojnalog.html">Moj nalog</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="o-nama.html">O nama</a>
+                            </li>
+                            <li class="nav-item">
+                                <img class="lang-img" onclick="toggleLanguage('english')" src="img/united-kingdom.png" alt=""></li>
+                        </ul>
+                    </div>
+                </div>
+                </nav>
+            </header>
+        </div>
+        
+        <div class="content-container nav-cont english">
+            <header class="header">
+                <nav class="navbar navbar-expand-lg navbar-light navigacija">
+                    <div class="logo">
+                        <a class="navbar-brand" href="index.html">
+                            <img src="img/logo.png" width="30" height="30" class="header-logo" alt="Logo">
+                        </a>
+                    </div>
+                    <div class="meni">
+                        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav ml-auto">
+                            <li class="nav-item active">
+                                <a class="nav-link" href="index.html">Home <span class="sr-only">(current)</span></a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="galerija.html">Gallery</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="jelovnik.html" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                    Menu
+                                </a>
+                                <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                    <a class="dropdown-item" href="jelovnik.html">Complete menu</a>
+                                    <a class="dropdown-item" href="predjela.html">Appetizers</a>
+                                    <a class="dropdown-item" href="glavna.html">Main Course</a>
+                                    <a class="dropdown-item" href="dezert.html">Dessert</a>
+                                </div>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="mojnalog.html">My Account</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="o-nama.html">About Us</a>
+                            </li>
+                            <li class="nav-item">
+                                <img class="lang-img" onclick="toggleLanguage('serbian')" src="img/serbia.png"  alt="">
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                </nav>
+            </header>
+        </div>
+        
+    </div>
+    </div>
+
+    <div class="bread-div">
+        <nav aria-label="breadcrumb" class="serbian">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="index.html">Početna</a></li>
+                <li class="breadcrumb-item " ><a href="glavna.html">Glavna jela</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Gan Sum</li>
+            </ol>
+        </nav>
+        <nav aria-label="breadcrumb" class="english">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                <li class="breadcrumb-item" ><a href="glavna.html">Main Course</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Gan Sum</li>
+            </ol>
+        </nav>
+    </div>
+    
+
+    <div class="jelo-div">
+        <div class="col-12  glavno serbian">
+            <div class="card" data-id="5" data-name="Gan Sum" data-price="1400">
+                <img src="img/glavno-2.jpg" class="card-img-top" alt="">
+                <div class="card-body">
+                    <h5 class="card-title">Gan Sum</h5>
+                    <p class="card-p">Rak sa povrćem je ukusno jelo koje kombinuje sočne komade raka sa svežim sezonskim povrćem. Svaki zalogaj pruža bogat ukus mora, uz dodatak hrskavog povrća koje doprinosi svežini i teksturi jela. Ova kombinacija čini jelo izuzetno ukusnim i hranljivim. Obično se poslužuje sa aromatičnim začinima i biljem, što dodatno obogaćuje ukus. Rak sa povrćem je idealan izbor za ljubitelje morskih plodova i sve one koji žele da uživaju u ukusnoj, uravnoteženoj i hranljivoj ishrani.</p>
+                    <p class="card-text" data-id="5"><span class="ocena"></span></p>
+                    
+                    
+                    
+                    <div class="portion-selection">
+                        <label for="portion-size-1">Odaberite veličinu porcije:</label>
+                        <select id="portion-size-1" class="portion-size" data-id="5">
+                            <option value="mala">Mala porcija - 1400 RSD</option>
+                            <option value="velika">Velika porcija - 2000 RSD</option>
+                        </select>
+                    </div>
+                    <div class="quantity-selection">
+                        <label for="quantity-1">Odaberite količinu:</label>
+                        <input type="number" min="1" id="quantity-1" class="quantity-input" data-id="5" min="1" value="1">
+                    </div>
+                    <a href="#" data-id="5" class="button-card">Naruči</a>
+                    <div class="rate-div">
+                        <input type="number" min="1" max="5" class="rating-input" data-id="5" placeholder="Oceni jelo">
+                        <a class="rate-button" data-id="5">Oceni</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="col-12  glavno english">
+            <div class="card" data-id="5" data-name="Gan Sum" data-price="1400">
+                <img src="img/glavno-2.jpg" class="card-img-top" alt="" data-url="gansum.html">
+                <div class="card-body">
+                    <h5 class="card-title">Gan Sum</h5>
+                    <p class="card-p">Crab with vegetables is a delicious dish that combines juicy crab meat with fresh seasonal vegetables. Each bite offers a rich taste of the sea, with the addition of crispy vegetables that add freshness and texture to the dish. This combination makes the dish extremely flavorful and nutritious. It is usually served with aromatic spices and herbs, further enhancing the taste. Crab with vegetables is an ideal choice for seafood lovers and anyone looking to enjoy a tasty, balanced, and nutritious meal.</p>
+                    <p class="card-text" data-id="5"><span class="ocena"></span></p>
+                    
+                    
+                    
+                    <div class="portion-selection">
+                        <label for="portion-size-1">Choose portion size:</label>
+                        <select id="portion-size-1" class="portion-size" data-id="5">
+                            <option value="small">Small portion - 1400 RSD</option>
+                            <option value="large">Large portion - 2000 RSD</option>
+                        </select>
+                    </div>
+                    <div class="quantity-selection">
+                        <label for="quantity-1">Choose quantity:</label>
+                        <input type="number" min="1" id="quantity-1" class="quantity-input" data-id="5" min="1" value="1">
+                    </div>
+                    <a href="#" data-id="5" class="button-card">Order</a>
+                    <div class="rate-div">
+                        <input type="number" min="1" max="5" class="rating-input" data-id="5" placeholder="Rate dish">
+                        <a class="rate-button" data-id="5">Rate</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+
+    <div class="download-div serbian">
+        <a href="jelovnik.pdf" download="jelovnik" class="download-btn">Preuzmi jelovnik</a>
+    </div>
+    
+    <div class="download-div english">
+        <a href="jelovnik.pdf" download="jelovnik" class="download-btn">Download menu</a>
+    </div>
+
+    <div id="footer"><div class="footer-div">
+        <div class="logo-div col-12">
+            <img src="img/logo.png" alt="">
+            <p>Bulevar kralja Aleksandra 73</p>
+            <p class="serbian">Beograd</p>
+            <p class="english">Belgrade</p>
+        </div>
+    </div>
+    
+    <footer class="footer serbian">
+        <p>„Copyright 2024, Veljko Veljković, Visoka ICT"</p>
+    </footer>
+    <footer class="footer english">
+        <p>„Copyright 2024, Veljko Veljkovic, Visoka ICT"</p>
+    </footer></div>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <script src="ocena.js"></script>
+    
+    <script src="script.js"></script>
+    <script src="porudzbina.js"></script>
+    
+</body>
+</html>

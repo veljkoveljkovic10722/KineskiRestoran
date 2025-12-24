@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title class="serbian">Northern - O nama</title>
+    <link rel="icon" href="img/logo.png" type="image/x-icon">
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="meni1">
+
+    <div id="meni1">
+        <div class="content-container nav-cont serbian">
+            <header class="header">
+                <nav class="navbar navbar-expand-lg navbar-light navigacija">
+                    <div class="logo">
+                        <a class="navbar-brand" href="index.html">
+                            <img src="img/logo.png" width="30" height="30" class="header-logo" alt="Logo">
+                        </a>
+                    </div>
+                    <div class="meni">
+                        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav ml-auto">
+                            <li class="nav-item active">
+                                <a class="nav-link" href="index.html">Pocetna<span class="sr-only">(current)</span></a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="galerija.html">Galerija</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="jelovnik.html" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                    Jelovnik
+                                </a>
+                                <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                    <a class="dropdown-item" href="jelovnik.html">Kompletna ponuda</a>
+                                    <a class="dropdown-item" href="predjela.html">Predjelo</a>
+                                    <a class="dropdown-item" href="glavna.html">Glavno jelo</a>
+                                    <a class="dropdown-item" href="dezert.html">Dezert</a>
+                                </div>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="mojnalog.html">Moj nalog</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="o-nama.html">O nama</a>
+                            </li>
+                            <li class="nav-item">
+                                <img class="lang-img" onclick="toggleLanguage('english')" src="img/united-kingdom.png" alt=""></li>
+                        </ul>
+                    </div>
+                </div>
+                </nav>
+            </header>
+        </div>
+        
+        <div class="content-container nav-cont english">
+            <header class="header">
+                <nav class="navbar navbar-expand-lg navbar-light navigacija">
+                    <div class="logo">
+                        <a class="navbar-brand" href="index.html">
+                            <img src="img/logo.png" width="30" height="30" class="header-logo" alt="Logo">
+                        </a>
+                    </div>
+                    <div class="meni">
+                        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav ml-auto">
+                            <li class="nav-item active">
+                                <a class="nav-link" href="index.html">Home <span class="sr-only">(current)</span></a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="galerija.html">Gallery</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="jelovnik.html" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                    Menu
+                                </a>
+                                <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                    <a class="dropdown-item" href="jelovnik.html">Complete menu</a>
+                                    <a class="dropdown-item" href="predjela.html">Appetizers</a>
+                                    <a class="dropdown-item" href="glavna.html">Main Course</a>
+                                    <a class="dropdown-item" href="dezert.html">Dessert</a>
+                                </div>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="mojnalog.html">My Account</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="o-nama.html">About Us</a>
+                            </li>
+                            <li class="nav-item">
+                                <img class="lang-img" onclick="toggleLanguage('serbian')" src="img/serbia.png"  alt="">
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                </nav>
+            </header>
+        </div>
+        
+    <nav aria-label="breadcrumb" class="serbian">
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="index.html">Početna</a></li>
+            <li class="breadcrumb-item active" aria-current="page">O nama</li>
+        </ol>
+    </nav>
+    <nav aria-label="breadcrumb" class="english">
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+            <li class="breadcrumb-item active" aria-current="page">About Us</li>
+        </ol>
+    </nav>
+    
+    <div class="map-cont-w">
+        <div class="content-container map-cont">
+            <div class="row justify-content-center ">
+                <div class="col-12 col-md-6 col-lg-6 ">
+                    <div id="map"></div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-6 map-right ">
+                    <h2 class="naslov-map serbian">Posetite nas!</h2>
+                    <h2 class="naslov-map english">Visit Us!</h2>
+                    <h3 class="podnaslov-map">Bulevar kralja Aleksandra 73, Beograd</h3>
+                    <h3 class="podnaslov-map">063/12-34-567</h3>
+                    <h3 class="podnaslov-map">011/123-456</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="content-container">
+        <div class="row justify-content-center ">
+            <div class="col-12 col-md-6 col-lg-6 sef-right ">
+                <h2 class="naslov">Sajt godine</h2>
+                <h3 class="podnaslov">6 godina zaredom</h3>
+                <p class="tekst">Naš restoran je ponosan što već godinama unazad osvaja 
+                    prestižne nagrade za najbolji sajt u industriji. Ovaj kontinuirani uspeh 
+                    svedoči o našoj predanosti pružanju vrhunskog online iskustva našim gostima.
+                    Kroz inovativan dizajn, korisnički orijentisan pristup i bogat sadržaj, 
+                    naš sajt se ističe kao lider u svojoj kategoriji. Ova priznanja su za nas 
+                    potvrda da smo na pravom putu i dodatni podstrek da nastavimo da se 
+                    razvijamo i unapređujemo kako bismo i dalje bili prepoznati kao brend od 
+                    poverenja u digitalnom svetu.</p>
+            </div>
+            <div class="col-12 col-md-6 col-lg-6 ">
+                <img src="img/awards-on-website.jpg" class="sajt-godine-img img-fluid">
+            </div>
+        </div>
+    </div>
+
+    <div class="content-container banner">
+        
+        <h2 class="serbian partneri naslov">Partneri</h2>
+        <h2 class="english partneri naslov">Partners</h2>
+        <div class="line line-carousel"></div>
+        <div class="row banner-container">
+            <div class="col-12 col-lg-3 text-center">
+                <img src="img/logos/usa-today.png" class="partner-logo" alt="Logo 1">
+            </div>
+            <div class="col-12 col-lg-3 text-center">
+                <img src="img/logos/business-insider.png" class="partner-logo" alt="Logo 2">
+            </div>
+            <div class="col-12 col-lg-3 text-center">
+                <img src="img/logos/forbes.png" class="partner-logo" alt="Logo 3">
+            </div>
+            <div class="col-12 col-lg-3 text-center">
+                <img src="img/logos/techcrunch.png" class="partner-logo" alt="Logo 4">
+            </div>
+        </div>
+    </div>
+
+    <div id="footer"><div class="footer-div">
+        <div class="logo-div col-12">
+            <img src="img/logo.png" alt="">
+            <p>Bulevar kralja Aleksandra 73</p>
+            <p class="serbian">Beograd</p>
+            <p class="english">Belgrade</p>
+        </div>
+    </div>
+    
+    <footer class="footer serbian">
+        <p>„Copyright 2024, Veljko Veljković, Visoka ICT"</p>
+    </footer>
+    <footer class="footer english">
+        <p>„Copyright 2024, Veljko Veljkovic, Visoka ICT"</p>
+    </footer></div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <script src="script.js"></script>
+    <script src="mapa.js"></script>
+</body>
+</html>

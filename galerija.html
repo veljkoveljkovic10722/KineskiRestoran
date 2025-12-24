@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title class="serbian">Northern - Galerija</title>
+    <link rel="icon" href="img/logo.png" type="image/x-icon">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="meni1">
+
+    <div id="meni1">
+      <div class="content-container nav-cont serbian">
+          <header class="header">
+              <nav class="navbar navbar-expand-lg navbar-light navigacija">
+                  <div class="logo">
+                      <a class="navbar-brand" href="index.html">
+                          <img src="img/logo.png" width="30" height="30" class="header-logo" alt="Logo">
+                      </a>
+                  </div>
+                  <div class="meni">
+                      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                      <span class="navbar-toggler-icon"></span>
+                  </button>
+                  <div class="collapse navbar-collapse" id="navbarNav">
+                      <ul class="navbar-nav ml-auto">
+                          <li class="nav-item active">
+                              <a class="nav-link" href="index.html">Pocetna<span class="sr-only">(current)</span></a>
+                          </li>
+                          <li class="nav-item">
+                              <a class="nav-link" href="galerija.html">Galerija</a>
+                          </li>
+                          <li class="nav-item dropdown">
+                              <a class="nav-link dropdown-toggle" href="jelovnik.html" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                  Jelovnik
+                              </a>
+                              <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                  <a class="dropdown-item" href="jelovnik.html">Kompletna ponuda</a>
+                                  <a class="dropdown-item" href="predjela.html">Predjelo</a>
+                                  <a class="dropdown-item" href="glavna.html">Glavno jelo</a>
+                                  <a class="dropdown-item" href="dezert.html">Dezert</a>
+                              </div>
+                          </li>
+                          <li class="nav-item">
+                              <a class="nav-link" href="mojnalog.html">Moj nalog</a>
+                          </li>
+                          <li class="nav-item">
+                              <a class="nav-link" href="o-nama.html">O nama</a>
+                          </li>
+                          <li class="nav-item">
+                              <img class="lang-img" onclick="toggleLanguage('english')" src="img/united-kingdom.png" alt=""></li>
+                      </ul>
+                  </div>
+              </div>
+              </nav>
+          </header>
+      </div>
+      
+      <div class="content-container nav-cont english">
+          <header class="header">
+              <nav class="navbar navbar-expand-lg navbar-light navigacija">
+                  <div class="logo">
+                      <a class="navbar-brand" href="index.html">
+                          <img src="img/logo.png" width="30" height="30" class="header-logo" alt="Logo">
+                      </a>
+                  </div>
+                  <div class="meni">
+                      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                      <span class="navbar-toggler-icon"></span>
+                  </button>
+                  <div class="collapse navbar-collapse" id="navbarNav">
+                      <ul class="navbar-nav ml-auto">
+                          <li class="nav-item active">
+                              <a class="nav-link" href="index.html">Home <span class="sr-only">(current)</span></a>
+                          </li>
+                          <li class="nav-item">
+                              <a class="nav-link" href="galerija.html">Gallery</a>
+                          </li>
+                          <li class="nav-item dropdown">
+                              <a class="nav-link dropdown-toggle" href="jelovnik.html" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                  Menu
+                              </a>
+                              <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                  <a class="dropdown-item" href="jelovnik.html">Complete menu</a>
+                                  <a class="dropdown-item" href="predjela.html">Appetizers</a>
+                                  <a class="dropdown-item" href="glavna.html">Main Course</a>
+                                  <a class="dropdown-item" href="dezert.html">Dessert</a>
+                              </div>
+                          </li>
+                          <li class="nav-item">
+                              <a class="nav-link" href="mojnalog.html">My Account</a>
+                          </li>
+                          <li class="nav-item">
+                              <a class="nav-link" href="o-nama.html">About Us</a>
+                          </li>
+                          <li class="nav-item">
+                              <img class="lang-img" onclick="toggleLanguage('serbian')" src="img/serbia.png"  alt="">
+                          </li>
+                      </ul>
+                  </div>
+              </div>
+              </nav>
+          </header>
+      </div>
+      
+  </div>
+  
+    </div>
+
+    <nav aria-label="breadcrumb" class="serbian">
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="index.html">Početna</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Galerija</li>
+        </ol>
+    </nav>
+    <nav aria-label="breadcrumb" class="english">
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Gallery</li>
+        </ol>
+    </nav>
+    
+    <div class="gallery-div">
+        <h2 class="h2-carousel serbian">Galerija</h2>
+        <p class="p-carousel serbian">Uživajte u raznolikosti kineske kuhinje koja vas vodi na putovanje kroz širok spektar ukusa, tekstura i aroma.</p>
+        <h2 class="h2-carousel english">Gallery</h2>
+        <p class="p-carousel english">Enjoy the diversity of Chinese cuisine, taking you on a journey through a wide range of flavors, textures, and aromas.</p>
+        <div class="line line-carousel"></div>
+    
+
+    <div class="content-container-width-carousel">
+    <div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel">
+        <ol class="carousel-indicators">
+          <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
+          <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
+          <li data-target="#carouselExampleIndicators" data-slide-to="2"></li>
+          <li data-target="#carouselExampleIndicators" data-slide-to="3"></li>
+          <li data-target="#carouselExampleIndicators" data-slide-to="4"></li>
+          <li data-target="#carouselExampleIndicators" data-slide-to="5"></li>
+          <li data-target="#carouselExampleIndicators" data-slide-to="6"></li>
+          <li data-target="#carouselExampleIndicators" data-slide-to="7"></li>
+          <li data-target="#carouselExampleIndicators" data-slide-to="9"></li>
+        </ol>
+        <div class="carousel-inner">
+        <div class="carousel-item active">
+            <video autoplay muted loop>
+                    <source src="img/4932519-hd_1366_720_30fps.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+            </video>
+        </div>
+          <div class="carousel-item ">
+            <img class="d-block w-10" src="img/galerija/1.jpg" alt="Slika 1">
+          </div>
+          <div class="carousel-item">
+            <img class="d-block w-100" src="img/galerija/2.jpg" alt="Slika 2">
+          </div>
+          <div class="carousel-item">
+            <img class="d-block w-100" src="img/galerija/3.jpg" alt="Slika 3">
+          </div>
+          <div class="carousel-item">
+            <img class="d-block w-100" src="img/galerija/4.jpg" alt="Slika 4">
+          </div>
+          <div class="carousel-item">
+            <img class="d-block w-100" src="img/galerija/5.jpg" alt="Slika 5">
+          </div>
+          <div class="carousel-item">
+            <img class="d-block w-100" src="img/galerija/6.jpg" alt="Slika 6">
+          </div>
+          <div class="carousel-item">
+            <img class="d-block w-100" src="img/galerija/7.jpg" alt="Slika 7">
+          </div>
+          <div class="carousel-item">
+            <img class="d-block w-100" src="img/galerija/8.jpg" alt="Slika 8">
+          </div>
+        </div>
+        <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="sr-only">Prethodna</span>
+        </a>
+        <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="sr-only">Sledeća</span>
+        </a>
+      </div>
+    </div>
+    </div>
+       
+
+    
+    <div id="footer"><div class="footer-div">
+        <div class="logo-div col-12">
+            <img src="img/logo.png" alt="">
+            <p>Bulevar kralja Aleksandra 73</p>
+            <p class="serbian">Beograd</p>
+            <p class="english">Belgrade</p>
+        </div>
+    </div>
+    
+    <footer class="footer serbian">
+        <p>„Copyright 2024, Veljko Veljković, Visoka ICT"</p>
+    </footer>
+    <footer class="footer english">
+        <p>„Copyright 2024, Veljko Veljkovic, Visoka ICT"</p>
+    </footer></div>
+
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

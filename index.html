@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title class="serbian">Northern</title>
+    <link rel="icon" href="img/logo.png" type="image/x-icon"></title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="meni1">
+        <div class="content-container nav-cont serbian">
+            <header class="header">
+                <nav class="navbar navbar-expand-lg navbar-light navigacija">
+                    <div class="logo">
+                        <a class="navbar-brand" href="index.html">
+                            <img src="img/logo.png" width="30" height="30" class="header-logo" alt="Logo">
+                        </a>
+                    </div>
+                    <div class="meni">
+                        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav ml-auto">
+                            <li class="nav-item active">
+                                <a class="nav-link" href="index.html">Pocetna<span class="sr-only">(current)</span></a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="galerija.html">Galerija</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="jelovnik.html" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                    Jelovnik
+                                </a>
+                                <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                    <a class="dropdown-item" href="jelovnik.html">Kompletna ponuda</a>
+                                    <a class="dropdown-item" href="predjela.html">Predjelo</a>
+                                    <a class="dropdown-item" href="glavna.html">Glavno jelo</a>
+                                    <a class="dropdown-item" href="dezert.html">Dezert</a>
+                                </div>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="mojnalog.html">Moj nalog</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="o-nama.html">O nama</a>
+                            </li>
+                            <li class="nav-item">
+                                <img class="lang-img" onclick="toggleLanguage('english')" src="img/united-kingdom.png" alt=""></li>
+                        </ul>
+                    </div>
+                </div>
+                </nav>
+            </header>
+        </div>
+        
+        <div class="content-container nav-cont english">
+            <header class="header">
+                <nav class="navbar navbar-expand-lg navbar-light navigacija">
+                    <div class="logo">
+                        <a class="navbar-brand" href="index.html">
+                            <img src="img/logo.png" width="30" height="30" class="header-logo" alt="Logo">
+                        </a>
+                    </div>
+                    <div class="meni">
+                        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav ml-auto">
+                            <li class="nav-item active">
+                                <a class="nav-link" href="index.html">Home <span class="sr-only">(current)</span></a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="galerija.html">Gallery</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="jelovnik.html" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                    Menu
+                                </a>
+                                <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                    <a class="dropdown-item" href="jelovnik.html">Complete menu</a>
+                                    <a class="dropdown-item" href="predjela.html">Appetizers</a>
+                                    <a class="dropdown-item" href="glavna.html">Main Course</a>
+                                    <a class="dropdown-item" href="dezert.html">Dessert</a>
+                                </div>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="mojnalog.html">My Account</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="o-nama.html">About Us</a>
+                            </li>
+                            <li class="nav-item">
+                                <img class="lang-img" onclick="toggleLanguage('serbian')" src="img/serbia.png"  alt="">
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                </nav>
+            </header>
+        </div>
+        
+    </div>
+
+
+    
+    <nav aria-label="breadcrumb" class="serbian">
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item active" aria-current="page">Početna</li>
+        </ol>
+    </nav>
+    <nav aria-label="breadcrumb" class="english">
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item active" aria-current="page">Home</li>
+        </ol>
+    </nav>
+
+
+    <div class="content-container serbian">
+        <div class="container restaurant-info ">
+            <div class="row">
+                <div class="col-12 col-md-6 col-lg-6 hero-left">
+                    <h2 class="naslov">Northern</h2>
+                    <h3 class="podnaslov">Ukus autentične kineske kuhinje</h3>
+                    <p class="tekst">Ukrcajte se na kulinarsko putovanje sa nama. Naš kuvar, sa preko 30 godina iskustva, poziva Vas da uživate
+                        u najsvežijim ukusima Kine. Uronite u bogatu tradiciju, dok svaki zalogaj priča priču o veštini, strasti i autentičnosti.
+                    </p>
+                    <div class="dugme-div">
+                        <button class="button" href="o-nama.html" id="o-nama">Pronađi nas</button>
+                        <div class="frame"></div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-6 ">
+                    <img src="img/d4e4112e-4f60-4f67-a939-5af2a8908caa-scaled.jpg" class="img-hero ">
+                </div>
+            </div>
+        </div>      
+    </div>
+
+
+    <div class="content-container english">
+        <div class="container restaurant-info ">
+            <div class="row">
+                <div class="col-12 col-md-6 col-lg-6 hero-left">
+                    <h2 class="naslov">Northern</h2>
+                    <h3 class="podnaslov">The taste of authentic Chinese cuisine</h3>
+                    <p class="tekst">Embark on a culinary journey with us. Our chef, with over 
+                        30 years of experience, invites you to savor the freshest flavors of China. 
+                        Immerse yourself in rich tradition, where every bite tells a story of skill, 
+                        passion, and authenticity.
+                    </p>
+                    <div class="dugme-div">
+                        <button class="button" >Find Us</button>
+                        <div class="frame"></div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-6 ">
+                    <img src="img/d4e4112e-4f60-4f67-a939-5af2a8908caa-scaled.jpg" class="img-hero ">
+                </div>
+            </div>
+        </div>      
+    </div>
+
+
+    <div class="content-container-width">
+        <h2 class="h2-main-gallery serbian">Doživite naš restoran</h2>
+        <h2 class="h2-main-gallery english">Experience Our Restaurant</h2>
+        <div class="line"></div>
+        <div class="row main-gallery">
+            <div class="col-12 col-md-6 col-lg-4 gallery-mainpg">
+                <img class="main-gallery-img" src="img/jelo-1.jpg" alt="">
+            </div>
+            <div class="col-12 col-md-6 col-lg-4 gallery-mainpg">
+                <img class="main-gallery-img" src="img/jelo-2.jpg" alt="">
+            </div>
+            <div class="col-12 col-md-6 col-lg-4 gallery-mainpg">
+                <img class="main-gallery-img" src="img/jelo-3.jpg" alt="">
+            </div>
+            <div class="col-12 col-md-6 col-lg-4 gallery-mainpg">
+                <img class="main-gallery-img" src="img/jelo-4.jpg" alt="">
+            </div>
+            <div class="col-12 col-md-6 col-lg-4 gallery-mainpg">
+                <img class="main-gallery-img" src="img/jelo-5.jpg" alt="">
+            </div>
+            <div class="col-12 col-md-6 col-lg-4 gallery-mainpg">
+                <img class="main-gallery-img" src="img/jelo-6.jpg" alt="">
+            </div>
+        </div>
+    </div>
+
+
+    <div class="content-container serbian">
+        <div class="row justify-content-center sef-kuhinje">
+            <div class="col-12 col-md-6 col-lg-6 ">
+                <img src="img/redcharlie-t-7KEq9M0b0-unsplash.jpg" class="img-fluid">
+            </div>
+            <div class="col-12 col-md-6 col-lg-6 sef-right ">
+                <h2 class="naslov">Šef kuhinje</h2>
+                <h3 class="podnaslov">Li Wei Chen</h3>
+                <p class="tekst">Kao šef kuhinje u našem restoranu, Li Wei Chen predstavlja srce i dušu naše kuhinje.
+                     Sa preko dve decenije iskustva u kulinarskom svetu, Li Wei donosi ne samo veštinu već i strast prema hrani.
+                      Njegova posvećenost tradicionalnim kineskim tehnikama kuvanja kombinovana sa kreativnim pristupom stvara 
+                      jedinstvene i nezaboravne ukuse. Li Wei nije samo majstor kulinarske veštine, već i inspiracija za celokupan
+                       tim, podstičući nas da težimo ka savršenstvu u svakom zalogaju. Njegova kuhinja nije samo hrana, već priča 
+                       koja nas povezuje sa kineskom tradicijom, kulturom i ljubavlju prema hrani.</p> 
+            </div>
+        </div>
+    </div>
+
+    <div class="content-container english">
+        <div class="row justify-content-center sef-kuhinje">
+            <div class="col-12 col-md-6 col-lg-6 ">
+                <img src="img/redcharlie-t-7KEq9M0b0-unsplash.jpg" class="img-fluid">
+            </div>
+            <div class="col-12 col-md-6 col-lg-6 sef-right ">
+                <h2 class="naslov">Chef</h2>
+                <h3 class="podnaslov">Li Wei Chen</h3>
+                <p class="tekst">As the head chef of our restaurant, 
+                    Li Wei Chen represents the heart and soul of our 
+                    kitchen. With over two decades of experience in the 
+                    culinary world, Li Wei brings not only skill but also 
+                    a passion for food. His dedication to traditional 
+                    Chinese cooking techniques combined with a creative 
+                    approach creates unique and unforgettable flavors. 
+                    Li Wei is not just a master of culinary arts but also 
+                    an inspiration for the entire team, encouraging us to 
+                    strive for perfection in every bite. His cuisine is not 
+                    just food, but a story that connects us with Chinese 
+                    tradition, culture, and love for food.</p> 
+            </div>
+        </div>
+    </div>
+
+
+
+    <div class="content-container-width ">
+        <h2 class="h2-main-gallery serbian">Najbolje iz ponude</h2>
+        <h2 class="h2-main-gallery english">The best of the offer</h2>
+        <div class="line"></div>
+        <div class="top-3-cont">
+            <div id="top-tri-jela-index"></div>
+        </div>
+        
+    </div>
+    
+    <div class="serbian">
+        <div class="content-container">
+            <div class="catering">
+                <h2 class="h2">Tražite ketering?</h2>
+                <p>Oduševite svoje goste našom ketering uslugom!</p>
+                <div class="dugme-div">
+                    <button class="button">Kontaktirajte nas</button>
+                    <div class="frame"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="english">
+        <div class="content-container">
+            <div class="catering">
+                <h2 class="h2">Looking for Catering?</h2>
+                <p>Delight your guests with our exceptional catering service!</p>
+                <div class="dugme-div">
+                    <button class="button" >Contact us</button>
+                    <div class="frame"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="content-container banner">
+        <h2 class="serbian partneri naslov">Partneri</h2>
+        <h2 class="english partneri naslov">Partners</h2>
+        <div class="line line-carousel"></div>
+        <div class="row banner-container">
+            <div class="col-12 col-lg-3 text-center">
+                <img src="img/logos/usa-today.png" class="partner-logo" alt="Logo 1">
+            </div>
+            <div class="col-12 col-lg-3 text-center">
+                <img src="img/logos/business-insider.png" class="partner-logo" alt="Logo 2">
+            </div>
+            <div class="col-12 col-lg-3 text-center">
+                <img src="img/logos/forbes.png" class="partner-logo" alt="Logo 3">
+            </div>
+            <div class="col-12 col-lg-3 text-center">
+                <img src="img/logos/techcrunch.png" class="partner-logo" alt="Logo 4">
+            </div>
+        </div>
+    </div>
+
+    <div id="footer"><div class="footer-div">
+        <div class="logo-div col-12">
+            <img src="img/logo.png" alt="">
+            <p>Bulevar kralja Aleksandra 73</p>
+            <p class="serbian">Beograd</p>
+            <p class="english">Belgrade</p>
+        </div>
+    </div>
+    
+    <footer class="footer serbian">
+        <p>„Copyright 2024, Veljko Veljković, Visoka ICT"</p>
+    </footer>
+    <footer class="footer english">
+        <p>„Copyright 2024, Veljko Veljkovic, Visoka ICT"</p>
+    </footer></div>
+
+    
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <script src="script.js"></script>
+    <script src="prikazitop3.js"></script>
+    <script src="ocena.js"></script>
+    <script src="porudzbina.js"></script>
+    <script src="index.js"></script>
+    
+</body>
+</html>
